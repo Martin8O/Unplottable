@@ -15,7 +15,7 @@
 ---
 
 > [!WARNING]
-> **This repository spoils the whole book** — [`bible/`](bible/), [`dev_history.md`](dev_history.md), and [`docs/adr.md`](docs/adr.md) lay out the full plot, every twist, and the ending.
+> **This repository spoils the whole book** — [`bible/`](bible/) and [`docs/adr.md`](docs/adr.md) lay out the full plot, every twist, and the ending.
 >
 > ### 📖 Read *Unplottable* first
 > **English — [download EPUB · MOBI · A5 PDF →](https://github.com/Martin8O/Unplottable/releases/tag/v1.0)** · or [read it here, chapter by chapter](manuscript/)
@@ -89,7 +89,6 @@ Honestly stated: this is the ceiling of a *fully automated* literary translation
 | [`book/`](book/) | Front/back matter, metadata, and the cover (`cover.png` + reproducible `cover.html` source) |
 | [`tools/`](tools/) | `gate.py` (quality gate) · `build.ps1` (EPUB / MOBI / A5 PDF) |
 | [`docs/`](docs/) | Decisions ([`adr.md`](docs/adr.md)), the writing workflow, and the stats dashboard |
-| [`dev_history.md`](dev_history.md) | The full changelog — every prompt, decision, and model-fit note |
 
 The planning wiki, the prompt plan, and all scratch work live in a private, gitignored `Local/` directory and are deliberately not published; documents here that point into it are pointing at notes, not at missing files.
 

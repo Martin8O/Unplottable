@@ -1,6 +1,8 @@
 # private working area — never committed
 Local/
 data/
+CLAUDE.md
+dev_history.md
 
 # separate local side-project (will get its own repository)
 Sasenka/

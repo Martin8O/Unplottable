@@ -21,7 +21,7 @@ Chapter spec can be a range (`6-10`), a list (`6, 8, 15`), one (`12`), an interl
 2. **Set the target line** in `Translation/RU/translate.workflow.js`: edit the single line
    `const REQUESTED = []` to the ids (e.g. `const REQUESTED = ["ch06","ch07","ch08","ch09","ch10"]`,
    or `const REQUESTED = "all"`). Nothing else in that file changes.
-3. **Run it:** `Workflow({ scriptPath: "D:/Projekty/Fun Fic/Translation/RU/translate.workflow.js" })`.
+3. **Run it:** `Workflow({ scriptPath: "Translation/RU/translate.workflow.js" })`.
    It translates each chapter flow-first and verifies each (Fable · high), writing to
    `Translation/RU/manuscript/…`. It runs in the background and reports when done.
 4. **Report back** for each chapter: story-intact? flows-now? de-personified? + the English
