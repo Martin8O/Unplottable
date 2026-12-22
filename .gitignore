@@ -1,0 +1,9 @@
+# build output
+build/
+*.epub
+*.mobi
+*.pdf
+
+# os junk
+Thumbs.db
+desktop.ini
