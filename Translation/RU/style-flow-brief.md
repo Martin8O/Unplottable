@@ -35,6 +35,6 @@ never have to re-read a paragraph to parse it. Beautiful is good only when it do
 - No lines added that carry new story information; nothing of substance dropped.
 
 ## The test
-Applied first to **chapters 4 and 5** (`style-test.workflow.js`). If the native reader finds these
+Applied first to **chapters 4 and 5**. If the native reader finds these
 flow and are easy to follow while the story is intact, this brief becomes the standard and the full
 run adopts it (and ch01 is re-done to match).

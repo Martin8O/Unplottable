@@ -11,7 +11,7 @@ manuscript/     the novel: part-N/chNN-slug.md, one file per chapter, YAML front
 Translation/RU/ the Russian edition «Белые пятна» — termbase, voice spec, mirrored manuscript
 book/           front/back matter, metadata, cover (cover.png + reproducible cover.html)
 tools/          gate.py (one-command quality gate) · build.ps1 (pandoc → EPUB/MOBI/PDF)
-docs/           this file · adr.md (decision index) · writing-workflow.md · stats.html
+docs/           this file · adr.md (decision index) · stats.html
 Local/          PRIVATE (gitignored): session brain, cookbook wiki, prompt plan, scratch
 ```
 

@@ -3,6 +3,9 @@ Local/
 data/
 CLAUDE.md
 dev_history.md
+docs/writing-workflow.md
+Translation/RU/TRANSLATE-CHAPTERS.md
+Translation/RU/*.workflow.js
 
 # separate local side-project (will get its own repository)
 Sasenka/

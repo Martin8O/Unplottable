@@ -88,7 +88,7 @@ Honestly stated: this is the ceiling of a *fully automated* literary translation
 | [`Translation/RU/`](Translation/RU/) | The Russian edition — termbase, voice spec, and the full translated manuscript |
 | [`book/`](book/) | Front/back matter, metadata, and the cover (`cover.png` + reproducible `cover.html` source) |
 | [`tools/`](tools/) | `gate.py` (quality gate) · `build.ps1` (EPUB / MOBI / A5 PDF) |
-| [`docs/`](docs/) | Decisions ([`adr.md`](docs/adr.md)), the writing workflow, and the stats dashboard |
+| [`docs/`](docs/) | Decisions ([`adr.md`](docs/adr.md)) and the stats dashboard |
 
 The planning wiki, the prompt plan, and all scratch work live in a private, gitignored `Local/` directory and are deliberately not published; documents here that point into it are pointing at notes, not at missing files.
 
